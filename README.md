@@ -22,3 +22,28 @@ Each image is passed through a shared CNN to generate embeddings.
 The Euclidean distance between embeddings is calculated.
 
 If the distance is below a threshold, the faces are considered a match.
+
+# 🧪 Dependencies
+
+Python 3.7+
+Jupyther Notebook
+TensorFlow
+OpenCV
+Matplotlib
+NumPy
+Random
+OS(Miscellaneous operating system interfaces)
+Uuid
+Kivy
+
+# 📷 Example Output
+
+Add screenshots, comparison examples, or terminal outputs here.
+
+# 🙋‍♂️ Contributing
+
+Contributions are welcome! Open an issue or submit a PR for any improvements or bug fixes.
+
+# ⚠️ Disclaimer
+
+.h5 file missing due to github upload rules you can create your own .h5 file by running jupyther code (Siamese_model.ipynb)
